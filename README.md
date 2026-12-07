@@ -8,7 +8,7 @@
 
 LF Worker takes a batch of keywords and turns each one into a finished WordPress article: researched against the live search results, written, illustrated, reviewed on desktop and mobile, and scheduled into a publishing calendar. It keeps running with my laptop switched off, and it only asks for me when one of my own rules says a human has to decide.
 
-I designed and built it end to end for the content team I work with: architecture, agents, validators, WordPress integration, dashboard and operations.
+I designed and built it for the content team I work with, using AI coding tools. I wrote the specification and the rulebook, decided how the agents work and what they are allowed to do, directed the AI agents that wrote the code, and tested and ran the result.
 
 ![The live dashboard: an isometric office where each agent shows what it is doing](./assets/dashboard.jpg)
 
